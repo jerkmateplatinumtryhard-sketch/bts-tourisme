@@ -770,6 +770,93 @@ body[data-theme="violet"]{
 .theme-opt.active{color:#fff;background:rgba(var(--red-rgb),.28);}
 .theme-opt .swatch{width:13px;height:13px;flex-shrink:0;transform:rotate(45deg);border:2px solid #fff;}
 
+
+/* ═══ SÉPARATION DES MATIÈRES ═══ */
+body[data-matiere="grct"] .ch-group:not(.grp-grct){display:none!important}
+body[data-matiere="ept"] .ch-group.grp-grct{display:none!important}
+body[data-matiere="grct"] .section:not(#grct):not(#quiz-ch8):not(#flash-ch8):not(#eval-ch8):not(#mistakes){display:none!important}
+body[data-matiere="ept"] #grct,body[data-matiere="ept"] #quiz-ch8,body[data-matiere="ept"] #flash-ch8,body[data-matiere="ept"] #eval-ch8{display:none!important}
+body[data-matiere="grct"] .chip:not(.chip-grct){display:none!important}
+body[data-matiere="ept"] .chip.chip-grct{display:none!important}
+
+/* ═══ SKIN MATIÈRE GRCT — identité propre ═══ */
+body[data-matiere="grct"]{
+  --red:#0fb5cd;--red-rgb:15,181,205;--red-dark:#076374;--red-mid:#0a8ba0;--red-hot:#2ad8ef;
+  --gold:#ffd166;
+  --f-disp:'Chakra Petch',sans-serif;
+}
+body[data-matiere="grct"] .hero{background:linear-gradient(135deg,#032730 0%,#05333f 55%,#02222b 100%)!important}
+body[data-matiere="grct"] .hero-eyebrow{box-shadow:4px 4px 0 rgba(0,0,0,.45);transform:skew(-4deg)}
+body[data-matiere="grct"] .hero h1{text-shadow:3px 3px 0 var(--red-dark),6px 6px 0 rgba(0,0,0,.4)}
+body[data-matiere="grct"] .card{clip-path:none!important;border-radius:16px;filter:none;box-shadow:0 12px 26px rgba(0,0,0,.35)}
+body[data-matiere="grct"] .hl{clip-path:none!important;border-radius:14px;filter:none;box-shadow:0 10px 22px rgba(0,0,0,.3)}
+body[data-matiere="grct"] .cycle{clip-path:none!important;border-radius:16px;filter:none}
+body[data-matiere="grct"] .sec-num{clip-path:none!important;border-radius:14px;transform:rotate(0)}
+body[data-matiere="grct"] .card-icon{clip-path:none!important;border-radius:10px;transform:rotate(0)}
+body[data-matiere="grct"] .cy-item{transform:skew(0);border-radius:6px;box-shadow:2px 2px 0 rgba(0,0,0,.4)}
+body[data-matiere="grct"] .eyebrow-sm{transform:skew(0);border-radius:6px}
+
+/* ═══ BOUTON IMPRESSION ═══ */
+.print-row{margin:16px 0 4px}
+.print-btn{
+  font-family:var(--f-ui);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;
+  color:#04262e;background:var(--cyan);border:none;padding:11px 20px;border-radius:10px;cursor:pointer;
+  box-shadow:0 8px 18px rgba(0,0,0,.35);
+}
+.print-btn:hover{filter:brightness(1.12)}
+
+/* ═══ IMPRESSION A4 — FICHE GRCT SEULE ═══ */
+@media print{
+  @page{size:A4;margin:8mm}
+  html,body{background:#fff!important}
+  body{--red:#0e7c8c;--red-rgb:14,124,140;--gold:#b98a1f;--ok:#2e8b57;--cyan:#0e7c8c;
+       --ink:#ffffff;--ink2:#41606c;--surface:#f4f8fa;--surface2:#e6eff3;--border:#c9dde4;
+       --paper:#16323c;--t1:#16323c}
+  .menu-btn,.theme-wrap,.overlay,.sidebar,.print-btn{display:none!important}
+  .main{margin:0!important}
+  .hero{display:none!important}
+  .section{display:none!important}
+  #grct{display:block!important;padding:0!important;animation:none!important;
+        column-count:2;column-gap:7mm;color:#16323c}
+  #grct *{animation:none!important;transition:none!important;text-shadow:none!important;
+          box-shadow:none!important;filter:none!important;clip-path:none!important;transform:none!important}
+  #grct .card,#grct .hl,#grct table,#grct .cycle,#grct .g2{break-inside:avoid}
+  #grct .sec-head,#grct .print-row{column-span:all}
+  #grct .sec-head{margin-bottom:6px;gap:10px}
+  #grct .sec-num{width:34px;height:34px;font-size:17px;background:#0e7c8c;color:#fff;border-radius:8px}
+  #grct .eyebrow-sm{color:#0e7c8c;background:#e6f3f6;border:none;font-size:9.5px;letter-spacing:.14em;padding:2px 8px}
+  #grct h2{font-size:17pt;color:#16323c;margin:2px 0 4px}
+  #grct .sec-head p{font-size:9.5pt;color:#41606c;margin:0}
+  #grct .hl{background:#f2fafc;border:1.5px solid #0e7c8c;color:#16323c;padding:7px 10px;margin:6px 0;
+            font-size:9pt;line-height:1.45;border-radius:8px}
+  #grct .hl::before{background:#0e7c8c;color:#fff;font-family:var(--f-ui);font-size:8px;margin:0 0 4px;
+                    padding:1px 8px;border-radius:4px}
+  #grct .hl strong{color:#0a5e6b}
+  #grct .hl-am{background:#fdf8ec;border-color:#c99a2e}
+  #grct .hl-am::before{background:#c99a2e;color:#fff}
+  #grct .hl-am strong{color:#8a6410}
+  #grct .hl-gr{background:#eef9f2;border-color:#2e8b57}
+  #grct .hl-gr::before{background:#2e8b57;color:#fff}
+  #grct .hl-gr strong{color:#1e6640}
+  #grct .cycle{background:#f4f8fa;border:1.5px solid #c9dde4;padding:8px;gap:6px;margin:6px 0;border-radius:10px}
+  #grct .cy-item{background:#0e7c8c;color:#fff;padding:5px 9px;font-size:9pt;border-radius:8px}
+  #grct .cy-item:nth-child(4n+3){background:#0a5e6b}
+  #grct .cy-item span{color:#d7eef3;font-size:8pt}
+  #grct .cy-arrow{color:#0e7c8c;font-size:13px}
+  #grct .g2{gap:8px;margin-bottom:8px;grid-template-columns:1fr 1fr}
+  #grct .card{background:#fff;border:1.5px solid #c9dde4;border-top:4px solid #0e7c8c;
+              padding:8px 10px;margin:0;border-radius:10px}
+  #grct .card-head{margin:0 0 6px;gap:8px}
+  #grct .card-icon{width:24px;height:24px;font-size:12px;background:#e6f3f6;border:1.5px solid #0e7c8c;border-radius:6px}
+  #grct .card-title{font-family:var(--f-ui);font-size:10.5pt;color:#0a5e6b;letter-spacing:.02em}
+  #grct .item{padding:3px 0 3px 10px;margin-top:4px;border-left:2.5px solid #0e7c8c;
+              font-size:9pt;line-height:1.5;color:#24404a}
+  #grct .item strong{color:#0a5e6b}
+  #grct table{border:1.5px solid #0e7c8c}
+  #grct table th{background:#0e7c8c;color:#fff;font-size:9.5pt;padding:5px 8px}
+  #grct table td{background:#fff;color:#24404a;font-size:9pt;padding:4px 8px;border-bottom:1px solid #dcebf0}
+  #grct table tr:nth-child(even) td{background:#f4f8fa}
+}
 </style>
 <noscript>
 <style>
@@ -794,9 +881,9 @@ body[data-theme="violet"]{
 <!-- SIDEBAR -->
 <aside class="sidebar" id="sidebar">
   <div class="sidebar-logo">
-    <div class="eyebrow">BTS Tourisme · EPT</div>
-    <h2>Révision complète</h2>
-    <div class="sub">Épreuve Pratique de Tourisme</div>
+    <div class="eyebrow" id="logo-eyebrow">BTS Tourisme · EPT</div>
+    <h2 id="logo-title">Révision complète</h2>
+    <div class="sub" id="logo-sub">Épreuve Pratique de Tourisme</div>
   </div>
   <div class="sidebar-search">
     <input type="text" id="searchInput" placeholder="🔍 Rechercher un mot-clé…">
@@ -915,7 +1002,7 @@ body[data-theme="violet"]{
     </div>
   </div>
 
-  <div class="ch-group">
+  <div class="ch-group grp-grct">
     <div class="ch-label" onclick="toggleGroup(this)">
       <span class="dot" style="background:#19c8e8"></span>Matière : GRCT — Relation client
       <span class="p5-new">NEW</span>
@@ -996,7 +1083,9 @@ body[data-theme="violet"]{
     <div class="chip" onclick="goTo('ch0-intro')"><span class="n">0</span>Mercatique</div>
     <div class="chip" onclick="goTo('ch1-intro')"><span class="n">1</span>Analyser le marché</div>
     <div class="chip" onclick="goTo('ch7-diag')"><span class="n">7</span>Diagnostic &amp; Stratégies</div>
-    <div class="chip" onclick="goTo('grct')"><span class="n">🎤</span>GRCT</div>
+    <div class="chip chip-grct" onclick="goTo('grct')"><span class="n">🎤</span>GRCT</div>
+    <div class="chip chip-grct" onclick="goTo('quiz-ch8')"><span class="n">📝</span>Quiz GRC</div>
+    <div class="chip chip-grct" onclick="goTo('flash-ch8')"><span class="n">🎴</span>Flashcards GRC</div>
     <div class="chip" onclick="goTo('quiz-ch0')"><span class="n">📝</span>Quiz</div>
     <div class="chip" onclick="goTo('flash-ch0')"><span class="n">🃏</span>Flashcards</div>
   </div>
@@ -1532,6 +1621,8 @@ body[data-theme="violet"]{
       <p>Mise en situation : <strong>tu es l’agent d’accueil</strong>, le jury joue le client. Voici tout ce que tu fais et ce que tu dis, dans l’ordre.</p>
     </div>
   </div>
+
+  <div class="print-row"><button class="print-btn" onclick="window.print()">🖨 Imprimer la fiche (A4)</button></div>
 
   <div class="hl hl-am"><strong>★ MÉTHODE — annonce ton plan à l’oral :</strong> « L’accueil d’un client suit quatre temps : le <strong>contact</strong>, l’<strong>écoute et la découverte des besoins</strong>, le <strong>traitement de la demande</strong>, puis la <strong>prise de congé</strong>. » Ensuite tu déroules chaque temps avec tes exemples de phrases.</div>
 
@@ -3350,9 +3441,40 @@ document.getElementById('searchInput').addEventListener('input', function () {
 })();
 
 // ── ÉCRAN DE CHOIX DE MATIÈRE ──
+function applyMatiere(m) {
+  document.body.setAttribute('data-matiere', m);
+  const eb = document.getElementById('logo-eyebrow');
+  const lt = document.getElementById('logo-title');
+  const ls = document.getElementById('logo-sub');
+  const heb = document.querySelector('.hero-eyebrow');
+  const hh = document.querySelector('.hero h1');
+  const hp = document.querySelector('.hero > p');
+  if (m === 'grct') {
+    if (eb) eb.textContent = 'BTS Tourisme \u00b7 GRCT';
+    if (lt) lt.textContent = 'Relation client';
+    if (ls) ls.textContent = 'Gestion de la Relation Client et Touristique';
+    if (heb) heb.textContent = 'BTS Tourisme \u00b7 GRCT \u2014 Relation client';
+    if (hh) hh.innerHTML = 'La <em>Relation</em><br>Client';
+    if (hp) hp.textContent = "Le parcours complet d\u2019un client et les phrases \u00e0 sortir \u00e0 l\u2019oral en mode RP : toi tu es l\u2019agent d\u2019accueil, le jury joue le client.";
+  } else {
+    if (eb) eb.textContent = 'BTS Tourisme \u00b7 EPT';
+    if (lt) lt.textContent = 'R\u00e9vision compl\u00e8te';
+    if (ls) ls.textContent = '\u00c9preuve Pratique de Tourisme';
+    if (heb) heb.textContent = 'BTS Tourisme \u00b7 \u00c9preuve Pratique de Tourisme';
+    if (hh) hh.innerHTML = 'Mercatique<br>du <em>Tourisme</em>';
+    if (hp) hp.textContent = "Chapitres 0 \u2192 7 \u2014 tout le programme condens\u00e9, des quiz interactifs, des flashcards et des mini-\u00e9vals. Pr\u00e9pare ton dernier vol avant l\u2019examen.";
+  }
+}
+function goHome() {
+  document.querySelectorAll('.section.visible').forEach(s => s.classList.remove('visible'));
+  document.querySelectorAll('.nav-link.active').forEach(l => l.classList.remove('active'));
+  window.scrollTo({ top: 0 });
+}
 function pickMatiere(m) {
   try { localStorage.setItem('bts_matiere', m); } catch(e) {}
   document.getElementById('matiere-screen').classList.remove('show');
+  applyMatiere(m);
+  goHome();
   if (m === 'grct') goTo('grct');
 }
 function reopenMatiere() { document.getElementById('matiere-screen').classList.add('show'); }
@@ -3361,7 +3483,9 @@ function reopenMatiere() { document.getElementById('matiere-screen').classList.a
   if (!scr) return;
   let saved = null;
   try { saved = localStorage.getItem('bts_matiere'); } catch(e) {}
-  if (!saved) scr.classList.add('show');
+  if (!saved) { scr.classList.add('show'); return; }
+  applyMatiere(saved);
+  if (saved === 'grct') goTo('grct');
 })();
 
 // ── SEARCH ──
