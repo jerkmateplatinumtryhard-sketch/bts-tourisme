@@ -895,6 +895,21 @@ body[data-theme="violet"]{
     </div>
   </div>
 
+  <div class="ch-group">
+    <div class="ch-label" onclick="toggleGroup(this)">
+      <span class="dot" style="background:#19c8e8"></span>GRC — Relation client
+      <span class="p5-new">NEW</span>
+      <span class="chev">▶</span>
+    </div>
+    <div class="ch-items">
+      <div class="nav-link" onclick="goTo('ch8-accueil',this)"><span class="dot-s" style="background:#19c8e8"></span>Prise de contact</div>
+      <div class="nav-link" onclick="goTo('ch8-besoins',this)"><span class="dot-s" style="background:#19c8e8"></span>Écoute &amp; besoins</div>
+      <div class="nav-link" onclick="goTo('ch8-traiter',this)"><span class="dot-s" style="background:#19c8e8"></span>Reformulation &amp; traitement</div>
+      <div class="nav-link" onclick="goTo('ch8-conge',this)"><span class="dot-s" style="background:#19c8e8"></span>Prise de congé</div>
+      <div class="nav-link" onclick="goTo('ch8-lex',this)"><span class="dot-s" style="background:#19c8e8"></span>Lexique GRC</div>
+    </div>
+  </div>
+
 <div class="ch-group">
     <div class="ch-label" onclick="toggleGroup(this)">
       <span class="dot qz-col"></span>📝 Quiz interactif
@@ -909,6 +924,7 @@ body[data-theme="violet"]{
       <div class="nav-link" onclick="goTo('quiz-ch5',this)"><span class="dot-s qz-col"></span>Quiz — Chapitre 5</div>
       <div class="nav-link" onclick="goTo('quiz-ch6',this)"><span class="dot-s qz-col"></span>Quiz — Chapitre 6</div>
       <div class="nav-link" onclick="goTo('quiz-ch7',this)"><span class="dot-s qz-col"></span>Quiz — Chapitre 7<span class="p5-new">NEW</span></div>
+      <div class="nav-link" onclick="goTo('quiz-ch8',this)"><span class="dot-s qz-col"></span>Quiz — Chapitre 8<span class="p5-new">NEW</span></div>
       <div class="nav-link" onclick="goTo('mistakes',this)"><span class="dot-s" style="background:#ff2e58"></span>Erreurs à revoir<span class="fc-badge" id="mistakes-badge" style="display:none">0</span></div>
     </div>
   </div>
@@ -927,6 +943,7 @@ body[data-theme="violet"]{
       <div class="nav-link" onclick="goTo('flash-ch5',this)"><span class="dot-s fc-col"></span>Flashcards — Chapitre 5</div>
       <div class="nav-link" onclick="goTo('flash-ch6',this)"><span class="dot-s fc-col"></span>Flashcards — Chapitre 6</div>
       <div class="nav-link" onclick="goTo('flash-ch7',this)"><span class="dot-s fc-col"></span>Flashcards — Chapitre 7<span class="p5-new">NEW</span></div>
+      <div class="nav-link" onclick="goTo('flash-ch8',this)"><span class="dot-s fc-col"></span>Flashcards — Chapitre 8<span class="p5-new">NEW</span></div>
       <div class="nav-link" onclick="goTo('flash-unknown',this)"><span class="dot-s" style="background:#ff2e58"></span>À apprendre<span class="fc-badge" id="fc-unknown-badge" style="display:none">0</span></div>
     </div>
   </div>
@@ -945,6 +962,7 @@ body[data-theme="violet"]{
       <div class="nav-link" onclick="goTo('eval-ch5',this)"><span class="dot-s" style="background:#b18cff"></span>Éval — Chapitre 5</div>
       <div class="nav-link" onclick="goTo('eval-ch6',this)"><span class="dot-s" style="background:#b18cff"></span>Éval — Chapitre 6</div>
       <div class="nav-link" onclick="goTo('eval-ch7',this)"><span class="dot-s" style="background:#b18cff"></span>Éval — Chapitre 7<span class="p5-new">NEW</span></div>
+      <div class="nav-link" onclick="goTo('eval-ch8',this)"><span class="dot-s" style="background:#b18cff"></span>Éval — Chapitre 8<span class="p5-new">NEW</span></div>
     </div>
   </div>
 </aside>
@@ -956,11 +974,12 @@ body[data-theme="violet"]{
 <div class="hero" id="home">
   <div class="hero-eyebrow">BTS Tourisme · Épreuve Pratique de Tourisme</div>
   <h1>Mercatique<br>du <em>Tourisme</em></h1>
-  <p>Chapitres 0 → 7 — tout le programme condensé, des quiz interactifs, des flashcards et des mini-évals. Prépare ton dernier vol avant l'examen.</p>
+  <p>Chapitres 0 → 8 — tout le programme condensé, des quiz interactifs, des flashcards et des mini-évals. Prépare ton dernier vol avant l'examen.</p>
   <div class="hero-chips">
     <div class="chip" onclick="goTo('ch0-intro')"><span class="n">0</span>Mercatique</div>
     <div class="chip" onclick="goTo('ch1-intro')"><span class="n">1</span>Analyser le marché</div>
     <div class="chip" onclick="goTo('ch7-diag')"><span class="n">7</span>Diagnostic &amp; Stratégies</div>
+    <div class="chip" onclick="goTo('ch8-accueil')"><span class="n">8</span>Relation client</div>
     <div class="chip" onclick="goTo('quiz-ch0')"><span class="n">📝</span>Quiz</div>
     <div class="chip" onclick="goTo('flash-ch0')"><span class="n">🃏</span>Flashcards</div>
   </div>
@@ -1484,6 +1503,193 @@ body[data-theme="violet"]{
 <!-- ══════════════════════════════════
      QUIZ — CH0
 ══════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════
+     GRC — RELATION CLIENT (CH8)
+═══════════════════════════════════════════ -->
+<section class="section" id="ch8-accueil">
+  <div class="sec-head">
+    <div class="sec-num">8</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm" style="color:#19c8e8">GRC · Relation client</div>
+      <h2>La prise de contact</h2>
+      <p>Le premier contact décide de tout : c’est lui qui installe la confiance et lance l’échange.</p>
+    </div>
+  </div>
+
+  <div class="hl hl-am"><strong>★ MÉTHODE — le parcours client en 4 temps :</strong> <strong>1.</strong> Prise de contact → <strong>2.</strong> Écoute &amp; découverte des besoins → <strong>3.</strong> Reformulation &amp; traitement de la demande → <strong>4.</strong> Prise de congé. À l’examen, situe toujours ta réponse dans ce parcours.</div>
+
+  <div class="g2">
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">🌟</div><div><div class="card-title">Étape 1 — Créer une bonne impression</div></div></div>
+      <div class="item"><strong>Définition :</strong> donner une bonne image de soi dès le premier contact et <strong>inspirer confiance</strong> au client.</div>
+      <div class="item"><strong>Techniques :</strong> sourire naturellement, saluer le client, adopter une <strong>posture ouverte</strong>.</div>
+      <div class="item"><strong>Exemple :</strong> tenue propre et professionnelle.</div>
+      <div class="item"><strong>Conseils :</strong> ne pas rester sur son téléphone, être disponible dès son arrivée.</div>
+    </div>
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">👋</div><div><div class="card-title">Étape 2 — Saluer avec courtoisie</div></div></div>
+      <div class="item"><strong>Définition :</strong> la formule qui <strong>ouvre l’échange</strong> et installe une relation courtoise avec le client.</div>
+      <div class="item"><strong>Techniques :</strong> saluer dès l’arrivée, ton chaleureux, <strong>regarder le client dans les yeux</strong>, formules de politesse.</div>
+      <div class="item"><strong>Exemples :</strong> « Bonjour, bienvenue ! » · « Bonjour Madame / Monsieur. » · « Comment allez-vous ? »</div>
+      <div class="item"><strong>Conseils :</strong> parler clairement, éviter un ton trop familier, <strong>adapter son langage au client</strong>.</div>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">🤝</div><div><div class="card-title">Étape 3 — Proposer son aide</div></div></div>
+      <div class="item"><strong>Définition :</strong> montrer au client qu’on est <strong>disponible</strong> pour répondre à ses besoins et l’accompagner.</div>
+      <div class="item"><strong>Techniques :</strong> poser des <strong>questions ouvertes</strong>, se montrer disponible, être à l’écoute, identifier rapidement la demande.</div>
+      <div class="item"><strong>Exemples :</strong> « Puis-je vous renseigner ? » · « Que puis-je faire pour vous ? » · « Avez-vous besoin d’aide ? »</div>
+      <div class="item"><strong>Conseils :</strong> ne pas forcer le client, respecter son <strong>besoin d’autonomie</strong>, être patient et attentif.</div>
+    </div>
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">✨</div><div><div class="card-title">Aller plus loin — le contact chaleureux</div></div></div>
+      <div class="item">Une <strong>attitude ouverte dès l’entrée</strong> met immédiatement le visiteur en confiance — contact visuel et sourire accueillant dès la prise en charge, même si l’on est occupé.</div>
+      <div class="item"><strong>Adapter sa salutation</strong> au profil et au contexte du visiteur : « Bonjour ! Bienvenue, comment puis-je vous aider aujourd’hui ? »</div>
+    </div>
+  </div>
+
+  <div class="hl hl-gr"><strong>⚑ POINT EXAMEN :</strong> ne pas se limiter à la remise de dépliants ! Identifier les <strong>besoins réels</strong> du touriste pour suggérer des <strong>conseils sur mesure</strong> : indiquer des adresses locales authentiques, tracer l’itinéraire directement sur le plan.</div>
+</section>
+
+<section class="section" id="ch8-besoins">
+  <div class="sec-head">
+    <div class="sec-num">8</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm" style="color:#19c8e8">GRC · Relation client</div>
+      <h2>Écoute active &amp; découverte des besoins</h2>
+      <p>On ne vend pas : on écoute, on questionne, on comprend. C’est le cœur de la GRC.</p>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">👂</div><div><div class="card-title">Écouter activement la demande</div></div></div>
+      <div class="item"><strong>Définition :</strong> être attentif à ce que le client explique, montrer qu’on s’intéresse à sa demande et qu’on <strong>comprend ses attentes</strong>.</div>
+      <div class="item"><strong>Techniques :</strong> regarder le client, ne pas couper la parole, posture ouverte, <strong>signes d’écoute</strong> (sourire, hochement de tête).</div>
+      <div class="item"><strong>Exemples :</strong> « Je vous écoute, que puis-je faire pour vous ? » · « Très bien, je comprends votre demande. »</div>
+      <div class="item"><strong>Conseils :</strong> rester concentré, être patient et disponible, <strong>éviter les distractions</strong>.</div>
+    </div>
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">🔎</div><div><div class="card-title">Découvrir les besoins du client</div></div></div>
+      <div class="item"><strong>Définition :</strong> identifier précisément les <strong>attentes, les envies et les besoins</strong> du client.</div>
+      <div class="item"><strong>Techniques :</strong> questions ouvertes, questions fermées pour préciser, questions de <strong>relance</strong>.</div>
+      <div class="item"><strong>Conseils :</strong> poser des questions simples et précises, <strong>pas trop à la fois</strong>, adapter les questions au profil du client.</div>
+    </div>
+  </div>
+
+  <table>
+    <thead><tr><th>Type de question</th><th>À quoi ça sert</th><th>Exemple concret</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Ouverte</strong></td><td>Laisser le client s’exprimer librement, faire parler</td><td>« Quel type de séjour recherchez-vous ? »</td></tr>
+      <tr><td><strong>Fermée</strong></td><td>Préciser une information (réponse oui / non / choix)</td><td>« Vous préférez un séjour culturel ou plutôt détente ? »</td></tr>
+      <tr><td><strong>De relance</strong></td><td>Approfondir un point, obtenir un détail</td><td>« Quel est votre budget ? »</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="section" id="ch8-traiter">
+  <div class="sec-head">
+    <div class="sec-num">8</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm" style="color:#19c8e8">GRC · Relation client</div>
+      <h2>Reformulation &amp; traitement de la demande</h2>
+      <p>Vérifier qu’on a compris, puis proposer la bonne solution — argumentée et réaliste.</p>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">🔁</div><div><div class="card-title">La reformulation</div></div></div>
+      <div class="item"><strong>Définition :</strong> répéter avec <strong>ses propres mots</strong> les informations du client pour vérifier qu’on a bien compris sa demande.</div>
+      <div class="item"><strong>Techniques :</strong> reformuler les informations importantes, résumer les attentes, <strong>demander une confirmation</strong>.</div>
+      <div class="item"><strong>Exemples :</strong> « Si j’ai bien compris, vous souhaitez partir une semaine en Espagne avec un budget de 800 € ? » · « Vous recherchez donc un hôtel proche de la plage, c’est bien cela ? »</div>
+      <div class="item"><strong>Conseils :</strong> être clair et précis, <strong>ne pas déformer</strong> les propos du client, le laisser corriger si nécessaire.</div>
+    </div>
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">✅</div><div><div class="card-title">Traiter la demande du client</div></div></div>
+      <div class="item"><strong>Définition :</strong> apporter une <strong>réponse adaptée</strong> aux besoins du client et proposer une solution satisfaisante.</div>
+      <div class="item"><strong>Techniques :</strong> rechercher les informations nécessaires, <strong>présenter plusieurs solutions</strong>, argumenter ses propositions, vérifier que la solution convient.</div>
+      <div class="item"><strong>Exemples :</strong> « Je peux vous proposer deux hôtels qui correspondent à vos critères. » · « Cet établissement est idéal puisqu’il se situe à proximité du centre-ville. »</div>
+      <div class="item"><strong>Conseils :</strong> être réactif et professionnel, donner des informations fiables, <strong>personnaliser</strong> les propositions.</div>
+    </div>
+  </div>
+
+  <div class="hl hl-gr"><strong>⚑ POINT EXAMEN :</strong> ne <strong>jamais promettre</strong> quelque chose sans être certain de pouvoir le faire — la confiance du client se construit et se détruit en une phrase.</div>
+</section>
+
+<section class="section" id="ch8-conge">
+  <div class="sec-head">
+    <div class="sec-num">8</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm" style="color:#19c8e8">GRC · Relation client</div>
+      <h2>La prise de congé</h2>
+      <p>La fin de l’échange compte autant que le début : c’est elle qui fidélise.</p>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">📝</div><div><div class="card-title">1 · S’assurer de la satisfaction client</div></div></div>
+      <div class="item"><strong>Définition :</strong> vérifier que la demande a été <strong>entièrement prise en charge</strong> avant de terminer l’échange.</div>
+      <div class="item"><strong>Technique :</strong> question de validation.</div>
+      <div class="item"><strong>Exemples :</strong> « Ai-je répondu à toutes vos questions ? » · « Puis-je faire autre chose pour vous ? »</div>
+      <div class="item"><strong>Conseil :</strong> laisser au client le temps de répondre — éviter « Bon, c’est tout ? » qui le presse.</div>
+    </div>
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">🙏</div><div><div class="card-title">2 · Remercier et rassurer</div></div></div>
+      <div class="item"><strong>Définition :</strong> valoriser l’expérience du client et lui laisser une <strong>impression positive</strong>.</div>
+      <div class="item"><strong>Techniques :</strong> remercier chaleureusement, <strong>rappeler que le client peut revenir</strong> en cas de besoin.</div>
+      <div class="item"><strong>Exemple :</strong> « Merci pour votre visite, je suis sûr que vous passerez un excellent séjour ! »</div>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">🔗</div><div><div class="card-title">3 · Préparer une prochaine interaction</div></div></div>
+      <div class="item"><strong>Définition :</strong> s’assurer que le client <strong>reviendra</strong> — fidéliser le client (ex : lui laisser un avis sur l’office de tourisme).</div>
+      <div class="item"><strong>Technique :</strong> la <strong>carte de visite</strong>.</div>
+      <div class="item"><strong>Exemple :</strong> « Au plaisir de vous revoir, je vous laisse notre carte de visite. »</div>
+    </div>
+    <div class="card card-bl">
+      <div class="card-head"><div class="card-icon ci-bl">👤</div><div><div class="card-title">4 · Saluer de manière personnalisée</div></div></div>
+      <div class="item"><strong>Définition :</strong> dire au revoir de manière <strong>polie et personnalisée</strong>, en donnant au client les moyens de recontacter la structure.</div>
+      <div class="item"><strong>Exemple :</strong> « Au revoir M. et Mme Smith, passez un bon séjour ! »</div>
+      <div class="item"><strong>Techniques :</strong> infos pratiques (horaires d’ouverture), remise de carte de visite, <strong>enregistrement des infos du client</strong> dans nos logiciels.</div>
+      <div class="item"><strong>Conseil :</strong> noter dans la fiche ce qui a été proposé, pour <strong>faciliter le suivi</strong>.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ch8-lex">
+  <div class="sec-head">
+    <div class="sec-num">8</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm" style="color:#19c8e8">GRC · Relation client</div>
+      <h2>Lexique &amp; réflexe examen</h2>
+      <p>Les définitions à sortir sans hésiter le jour J.</p>
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-bl"><div class="card-head"><div class="card-icon ci-bl">📖</div><div><div class="card-title">Les définitions clés</div></div></div>
+      <div class="item"><strong>Prise de contact :</strong> donner une bonne image de soi dès le premier contact et inspirer confiance au client.</div>
+      <div class="item"><strong>Écoute active :</strong> être attentif à ce que dit le client et montrer qu’on comprend ses attentes (regard, signes d’écoute, ne pas couper).</div>
+      <div class="item"><strong>Reformulation :</strong> répéter avec ses propres mots la demande du client pour la faire valider.</div>
+      <div class="item"><strong>Fidélisation :</strong> donner au client envie de revenir et de recommander la structure (carte de visite, avis, suivi).</div>
+    </div>
+    <div class="card card-bl"><div class="card-head"><div class="card-icon ci-bl">🧭</div><div><div class="card-title">Le questionnement client</div></div></div>
+      <div class="item"><strong>Question ouverte :</strong> fait s’exprimer librement — « Quel type de séjour recherchez-vous ? »</div>
+      <div class="item"><strong>Question fermée :</strong> précise une information — « Vous préférez culturel ou détente ? »</div>
+      <div class="item"><strong>Question de relance :</strong> approfondit un détail — « Quel est votre budget ? »</div>
+      <div class="item"><strong>Question de validation :</strong> clôture la demande — « Ai-je répondu à toutes vos questions ? »</div>
+    </div>
+  </div>
+
+  <div class="hl hl-gr"><strong>⚑ RÉFLEXE EXAMEN :</strong> pour toute question de relation client, structure ta réponse en 4 points — <strong>Définition → Techniques → Exemple concret → Conseils d’application</strong>. C’est exactement la grille attendue en GRC.</div>
+</section>
+
 <section class="section" id="quiz-ch0">
   <div class="sec-head">
     <div class="sec-num">Q</div>
@@ -1534,6 +1740,22 @@ body[data-theme="violet"]{
     <button class="qreset" onclick="resetQuiz('q7')">↺ Réinitialiser</button>
   </div>
   <div id="q7-container"></div>
+</section>
+
+<section class="section" id="quiz-ch8">
+  <div class="sec-head">
+    <div class="sec-num">Q</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm">Quiz · Chapitre 8</div>
+      <h2>Quiz — Relation client (GRC)</h2>
+      <p>Questions issues du chapitre. Les mauvaises réponses vont dans « Erreurs à revoir » et tu dois trouver la bonne.</p>
+    </div>
+  </div>
+  <div class="quiz-header">
+    <div class="qscore">Score : <span id="q8-score">0/14</span></div>
+    <button class="qreset" onclick="resetQuiz('q8')">↺ Réinitialiser</button>
+  </div>
+  <div id="q8-container"></div>
 </section>
 
 <section class="section" id="mistakes">
@@ -1615,6 +1837,26 @@ body[data-theme="violet"]{
     </div>
   </div>
   <div class="fc-grid" id="f7-grid"></div>
+</section>
+
+<section class="section" id="flash-ch8">
+  <div class="sec-head">
+    <div class="sec-num">🃏</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm">Flashcards · Chapitre 8</div>
+      <h2>Flashcards — Relation client (GRC)</h2>
+      <p>Clique sur une carte pour voir la réponse. Coche ✓ si tu connais, ✗ si tu ne connais pas encore.</p>
+    </div>
+  </div>
+  <div class="fc-controls">
+    <div class="fc-stats">Connues : <span id="f8-known">0</span> · À apprendre : <span id="f8-unknown">0</span> · Total : <span id="f8-total">0</span></div>
+    <div class="fc-filter-wrap">
+      <div class="fc-filter active" data-set="f8" data-filter="all" onclick="setFilter('f8','all',this)">Toutes</div>
+      <div class="fc-filter fc-filter-unknown" data-set="f8" data-filter="unknown" onclick="setFilter('f8','unknown',this)">À apprendre</div>
+      <div class="fc-filter" data-set="f8" data-filter="known" onclick="setFilter('f8','known',this)">Connues</div>
+    </div>
+  </div>
+  <div class="fc-grid" id="f8-grid"></div>
 </section>
 
 <section class="section" id="flash-unknown">
@@ -2856,6 +3098,25 @@ body[data-theme="violet"]{
   <div id="eval-ch7-container"></div>
 </section>
 
+<section class="section" id="eval-ch8">
+  <div class="sec-head">
+    <div class="sec-num">✍️</div>
+    <div class="sec-meta">
+      <div class="eyebrow-sm" style="color:#b18cff">Mini-évaluation · Chapitre 8</div>
+      <h2>Évaluation — Relation client (GRC)</h2>
+      <p>Réponds par écrit. Pas besoin d'être exactement parfait — si ta réponse est assez proche, elle est validée ✓</p>
+    </div>
+  </div>
+  <div class="eval-intro">
+    <strong>Comment ça marche ?</strong> Tape ta réponse dans le champ texte, puis clique sur <em>« Vérifier »</em>. Le site compare intelligemment ta réponse à la réponse attendue — les synonymes, les formulations proches et l'ordre différent des mots sont acceptés. Si tu es partiellement juste, tu verras la réponse modèle pour compléter.
+  </div>
+  <div class="eval-score-bar">
+    <div class="eval-score-txt">Score : <span id="escore-ch8">0/6</span></div>
+    <button class="eval-reset-btn" onclick="resetEval('ch8')">↺ Recommencer</button>
+  </div>
+  <div id="eval-ch8-container"></div>
+</section>
+
 </main>
 
 <!-- Effets sonores du Persona -->
@@ -3068,9 +3329,9 @@ document.getElementById('searchInput').addEventListener('input', function () {
 (() => {
   const themes = [
     {key:'rouge',  name:'Rouge',  c:'#e60012'},
-    {key:'jojo',   name:'JoJo',   c:'#ffb300'},
+    {key:'jojo',   name:'Doré',  c:'#ffb300'},
     {key:'noir',   name:'Noir',   c:'#dcdcdc'},
-    {key:'cyber',  name:'Cyber',  c:'#00e5ff'},
+    {key:'cyber',  name:'Cyan',   c:'#00e5ff'},
     {key:'violet', name:'Violet', c:'#a86cff'}
   ];
   const panel = document.getElementById('theme-panel');
@@ -3307,10 +3568,26 @@ const quizData = {
     { q:"La croissance externe consiste à :", opts:["Ouvrir de nouvelles structures soi-même","Acheter ou acquérir de nouvelles sociétés","Augmenter les salaires","Créer de nouveaux produits en interne"], c:1, ex:"Croissance EXTERNE = acheter / acquérir des sociétés (fusions, rachats). La croissance INTERNE = développer soi-même." },
     { q:"Un risque majeur d'une acquisition :", opts:["Trop de visibilité sur internet","Doublons de postes et cultures de management différentes","Perte des prix de vente","Baisse du nombre d'unités produites"], c:1, ex:"Risques : doublons de postes, cultures de management différentes, disparités de salaires à harmoniser, image de prédateur, grèves et conflits sociaux." },
     { q:"La cannibalisation se produit quand :", opts:["Un produit est retiré du marché","Des produits du même groupe se font concurrence entre eux","Un concurrent copie notre produit","Deux entreprises fusionnent volontairement"], c:1, ex:"Cannibalisation = des produits du même groupe se font concurrence. Ex : transférer les Déferlantes à Toulouse pour l'éviter." }
+  ],
+  q8: [
+    { q:"Le premier contact a pour objectif de :", opts:["Vendre tout de suite","Donner une bonne image de soi et inspirer confiance","Remplir un formulaire administratif","Faire patienter le client"], c:1, ex:"Créer une bonne impression dès le premier contact, c’est inspirer confiance au client — la vente vient après." },
+    { q:"Parmi ces comportements, lequel est à ÉVITER dès l’accueil ?", opts:["Adopter une posture ouverte","Sourire naturellement","Rester sur son téléphone","Être disponible dès l’arrivée"], c:2, ex:"Ne pas rester sur son téléphone : il faut être disponible et attentif dès l’arrivée du client." },
+    { q:"Quelle salutation est la plus adaptée à un accueil professionnel ?", opts:["« Salut, ça va ? »","« Bonjour Madame, bienvenue ! »","« Ouais, qu’est-ce qu’il vous faut ? »","« Attendez un peu. »"], c:1, ex:"Courtoisie + ton chaleureux + formule de politesse : « Bonjour Madame, bienvenue ! »" },
+    { q:"Une question ouverte sert à :", opts:["Obtenir un oui ou un non","Faire s’exprimer librement le client","Clore l’échange","Vérifier une information précise"], c:1, ex:"La question ouverte fait parler : « Quel type de séjour recherchez-vous ? »" },
+    { q:"« Vous préférez un séjour culturel ou plutôt détente ? » est une question :", opts:["Ouverte","Fermée","De relance","De validation"], c:1, ex:"Question fermée : elle précise une information par un choix restreint." },
+    { q:"La reformulation permet de :", opts:["Convaincre le client d’acheter plus","Vérifier qu’on a bien compris sa demande","Accélérer l’échange","Remplacer l’écoute active"], c:1, ex:"Reformuler avec ses propres mots = vérifier sa compréhension et laisser le client corriger si nécessaire." },
+    { q:"Quelle phrase est une bonne reformulation ?", opts:["« Donc vous voulez partir. »","« Si j’ai bien compris, vous souhaitez une semaine en Espagne avec 800 € ? »","« C’est tout ce que vous voulez ? »","« Je note, on verra plus tard. »"], c:1, ex:"Une bonne reformulation résume les attentes et demande une confirmation." },
+    { q:"Pour bien traiter une demande, il faut :", opts:["Proposer une seule solution imposée","Présenter plusieurs solutions et les argumenter","Attendre que le client décide seul","Renvoyer le client vers Internet"], c:1, ex:"Rechercher les infos, présenter plusieurs solutions, argumenter, puis vérifier que la solution convient." },
+    { q:"Quelle est la règle d’or face au client ?", opts:["Promettre beaucoup pour rassurer","Ne jamais promettre sans être certain de pouvoir le faire","Ne rien proposer de précis","Laisser le client attendre"], c:1, ex:"On ne promet jamais rien sans être certain de pouvoir le faire — la confiance se détruit en une phrase." },
+    { q:"En fin d’échange, une question de validation c’est :", opts:["« Bon, c’est tout ? »","« Ai-je répondu à toutes vos questions ? »","« C’est fini ? »","« Vous avez autre chose ? »"], c:1, ex:"« Ai-je répondu à toutes vos questions ? » — et on laisse au client le temps de répondre." },
+    { q:"Pourquoi éviter de dire « Bon, c’est tout ? »", opts:["C’est trop poli","Ça presse le client et casse la relation","Ça prend trop de temps","C’est interdit par la hiérarchie"], c:1, ex:"Cette formule presse le client — on préfère une question de validation ouverte et patiente." },
+    { q:"Préparer une prochaine interaction, c’est :", opts:["Fidéliser : carte de visite, avis, invitation à revenir","Fixer un rendez-vous obligatoire","Envoyer un e-mail automatique","Terminer vite l’entretien"], c:0, ex:"Carte de visite, invitation à laisser un avis, « au plaisir de vous revoir » = fidélisation." },
+    { q:"« Au revoir M. et Mme Smith, passez un bon séjour ! » illustre :", opts:["Une salutation personnalisée","Une reformulation","Une question fermée","Un signe d’écoute"], c:0, ex:"Saluer de manière personnalisée = utiliser le nom du client et formuler un vœu adapté." },
+    { q:"Pourquoi noter ce qui a été proposé dans la fiche client ?", opts:["Pour surveiller le client","Pour faciliter le suivi de sa demande","Par obligation légale","Pour remplir le planning"], c:1, ex:"L’enregistrement des infos dans la fiche / le logiciel facilite le suivi et la continuité du service." }
   ]
 };
 
-const quizNames = { q0:'Chapitre 0', q1:'Chapitre 1', q2:'Chapitre 2', q3:'Chapitre 3', q4:'Chapitre 4', q5:'Chapitre 5', q6:'Chapitre 6', q7:'Chapitre 7' };
+const quizNames = { q0:'Chapitre 0', q1:'Chapitre 1', q2:'Chapitre 2', q3:'Chapitre 3', q4:'Chapitre 4', q5:'Chapitre 5', q6:'Chapitre 6', q7:'Chapitre 7', q8:'GRC — Relation client' };
 
 function getState() {
   try { return JSON.parse(localStorage.getItem('bts_state') || '{}'); }
@@ -3609,6 +3886,24 @@ const flashData = {
     { q:"Cannibalisation", a:"Des produits du même groupe qui se font concurrence entre eux (ex : déplacement d'un festival pour l'éviter)." },
     { q:"Océan bleu", a:"Créer un espace de marché peu disputé en exploitant au maximum les atouts d'un territoire. ≠ océan rouge (concurrence sur un marché saturé)." },
     { q:"VAKOG", a:"Visuel, Auditif, Kinesthésique, Olfactif, Gustatif — les 5 canaux sensoriels. Mîmo « zinzin » = investissement industriel." }
+  ],
+  f8: [
+    { q:"Prise de contact", a:"Donner une bonne image de soi dès le premier contact et INSPIRER CONFIANCE au client. C’est l’étape qui lance tout l’échange." },
+    { q:"Les 3 techniques du premier contact", a:"Sourire naturellement · Saluer le client · Adopter une posture ouverte. Et toujours : tenue propre, pas de téléphone, disponible dès l’arrivée." },
+    { q:"Saluer avec courtoisie — les formules", a:"« Bonjour, bienvenue ! » · « Bonjour Madame / Monsieur. » · « Comment allez-vous ? » — ton chaleureux, regard dans les yeux, formules de politesse." },
+    { q:"Proposer son aide — les formules", a:"« Puis-je vous renseigner ? » · « Que puis-je faire pour vous ? » · « Avez-vous besoin d’aide ? » — sans forcer le client." },
+    { q:"Écoute active — définition + signes", a:"Être attentif à ce que dit le client et montrer qu’on comprend ses attentes. Signes d’écoute : regard, hochement de tête, sourire — et ne jamais couper la parole." },
+    { q:"Question ouverte", a:"Fait s’exprimer librement le client. Ex : « Quel type de séjour recherchez-vous ? »" },
+    { q:"Question fermée", a:"Précise une information par un choix restreint. Ex : « Vous préférez un séjour culturel ou plutôt détente ? »" },
+    { q:"Question de relance", a:"Approfondit un point ou obtient un détail. Ex : « Quel est votre budget ? »" },
+    { q:"Reformulation — formule type", a:"« Si j’ai bien compris, vous souhaitez partir une semaine en Espagne avec un budget de 800 € ? » — résumer les attentes + demander confirmation." },
+    { q:"Traiter la demande — les 4 techniques", a:"Rechercher les informations · Présenter plusieurs solutions · Argumenter ses propositions · Vérifier que la solution convient au client." },
+    { q:"La règle d’or de la promesse", a:"NE JAMAIS promettre quelque chose sans être certain de pouvoir le faire. Ne pas déformer les propos du client." },
+    { q:"Question de validation", a:"En fin d’échange : « Ai-je répondu à toutes vos questions ? » · « Puis-je faire autre chose pour vous ? » — jamais « Bon, c’est tout ? »." },
+    { q:"Remercier et rassurer — exemple", a:"« Merci pour votre visite, je suis sûr que vous passerez un excellent séjour ! » — valoriser l’expérience, laisser une impression positive." },
+    { q:"Préparer une prochaine interaction", a:"Fidéliser : carte de visite (« Au plaisir de vous revoir »), inviter à laisser un avis sur l’office de tourisme." },
+    { q:"Saluer de manière personnalisée", a:"« Au revoir M. et Mme Smith, passez un bon séjour ! » — + infos pratiques (horaires), carte de visite, enregistrement dans nos logiciels." },
+    { q:"Le suivi de la demande", a:"Noter dans la fiche client ce qui a été proposé pour faciliter le suivi et la continuité du service." }
   ]
 };
 
@@ -3834,7 +4129,7 @@ function updateBadges() {
 
 // INIT
 Object.keys(quizData).forEach(renderQuiz);
-['f0','f1','f2','f3','f4','f5','f6','f7'].forEach(renderFC);
+['f0','f1','f2','f3','f4','f5','f6','f7','f8'].forEach(renderFC);
 updateBadges();
 updateFCBadges();
 renderMistakes();
@@ -4134,6 +4429,14 @@ const evalData = {
     { q:"Qu'est-ce qu'une stratégie de domination par les coûts ? Donne un exemple touristique.", model:"C'est la stratégie qui consiste à répartir les coûts fixes sur le plus grand nombre d'unités produites : l'entreprise cherche avant tout à faire du volume. Ex : Ryanair, les bateaux de croisière.", keywords:["coûts fixes","volume","unités","ryanair","croisière"], required:3 },
     { q:"Différencie croissance interne et croissance externe, puis cite deux risques d'une acquisition.", model:"Croissance interne : développer soi-même ses activités (nouvelles structures, nouveaux produits). Croissance externe : acheter / acquérir des sociétés. Risques : mobilisation de fonds importants (endettement, ouverture du capital), doublons de postes, cultures de management différentes, salaires à harmoniser, image de prédateur, grèves et conflits sociaux.", keywords:["interne","externe","acquérir","endettement","doublons","cultures","grèves","prédateur"], required:4 },
     { q:"Qu'est-ce que la cannibalisation ? Comment les organisations peuvent-elles l'éviter ?", model:"La cannibalisation = des produits appartenant au même groupe qui se font concurrence entre eux. On peut l'éviter en repositionnant ou transférant un produit sur un autre territoire (ex : transférer un festival à Toulouse), ou en visant un océan bleu.", keywords:["même groupe","produits","concurrence","transférer","éviter","océan bleu"], required:2 }
+  ],
+  ch8: [
+    { q:"Qu’est-ce que la prise de contact ? Quel est son objectif ?", model:"Créer une bonne image de soi dès le premier contact et inspirer confiance au client. Techniques : sourire, saluer, posture ouverte ; être disponible dès l’arrivée.", keywords:["image","confiance","premier contact","sourire","posture","disponible"], required:2 },
+    { q:"Cite deux techniques et deux conseils pour bien saluer un client avec courtoisie.", model:"Techniques : saluer dès l’arrivée, ton chaleureux, regarder dans les yeux, formules de politesse. Conseils : parler clairement, éviter un ton trop familier, adapter son langage au client.", keywords:["saluer","chaleureux","regard","politesse","familier","langage","clairement"], required:3 },
+    { q:"Quelle est la différence entre une question ouverte et une question fermée ? Donne un exemple de chaque.", model:"La question ouverte fait s’exprimer librement le client (« Quel type de séjour recherchez-vous ? »). La question fermée précise une information par un choix (« Culturel ou détente ? »).", keywords:["ouverte","librement","fermée","préciser","exemple","séjour"], required:3 },
+    { q:"Qu’est-ce que la reformulation et pourquoi est-elle essentielle en GRC ?", model:"Répéter avec ses propres mots les informations du client pour vérifier qu’on a bien compris sa demande, résumer ses attentes et lui laisser la possibilité de corriger.", keywords:["propre mots","vérifier","compris","attentes","corriger","confirmation"], required:2 },
+    { q:"Comment bien traiter la demande d’un client ? (techniques + règle d’or)", model:"Rechercher les informations, présenter plusieurs solutions, argumenter et vérifier que la solution convient. Règle d’or : ne jamais promettre sans être certain de pouvoir le faire.", keywords:["solutions","argumenter","adaptée","vérifier","promettre","certain"], required:3 },
+    { q:"Décris les 4 temps de la prise de congé.", model:"1. S’assurer de la satisfaction (question de validation). 2. Remercier et rassurer. 3. Préparer une prochaine interaction (carte de visite, avis, fidélisation). 4. Saluer de manière personnalisée et garder une trace dans la fiche client.", keywords:["satisfaction","remercier","fidélisation","carte de visite","personnalisée","fiche"], required:3 }
   ]
 };
 
@@ -4287,6 +4590,7 @@ renderEval('ch4');
 renderEval('ch5');
 renderEval('ch6');
 renderEval('ch7');
+renderEval('ch8');
 
 
 </script>
